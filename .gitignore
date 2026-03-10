@@ -1,0 +1,7 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+
+# Runtime data file
+petsLists.txt
